@@ -48,6 +48,7 @@ Some Home Assistant related forks and experiments live under this account too. T
 - [homeassistant-bpost-integration](https://github.com/myTselection/homeassistant-bpost-integration)
 - [HA-load-balancer](https://github.com/myTselection/HA-load-balancer)
 - [ha-car_wash](https://github.com/myTselection/ha-car_wash)
+- [lovelace-cardwallet](https://github.com/myTselection/lovelace-cardwallet)
 - [alfen_modbus](https://github.com/myTselection/alfen_modbus)
 - [clock-weather-card](https://github.com/myTselection/clock-weather-card)
 - [mobile_vikings](https://github.com/myTselection/mobile_vikings)
