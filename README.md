@@ -45,10 +45,9 @@ Pronounced *mighty selection*. The name comes from *my Technology selection*.
 
 Some Home Assistant related forks and experiments live under this account too. The tables above focus on owned custom integrations.
 
+- [homeassistant-bpost-integration](https://github.com/myTselection/homeassistant-bpost-integration)
+- [HA-load-balancer](https://github.com/myTselection/HA-load-balancer)
+- [ha-car_wash](https://github.com/myTselection/ha-car_wash)
 - [alfen_modbus](https://github.com/myTselection/alfen_modbus)
 - [clock-weather-card](https://github.com/myTselection/clock-weather-card)
-- [HA-load-balancer](https://github.com/myTselection/HA-load-balancer)
-- [homeassistant-bpost-integration](https://github.com/myTselection/homeassistant-bpost-integration)
 - [mobile_vikings](https://github.com/myTselection/mobile_vikings)
-- [nexxtmove](https://github.com/myTselection/nexxtmove)
-- [robonect](https://github.com/myTselection/robonect)
