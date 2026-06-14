@@ -2,6 +2,8 @@
 
 Home Assistant custom integrations, mostly focused on Belgian services, local utilities, subscriptions, mobility, energy, and practical day-to-day automation.
 
+Pronounced *mighty selection*. The name comes from *my Technology selection*.
+
 ![Total stars](https://img.shields.io/github/stars/myTselection?affiliations=OWNER&label=Total%20Stars&style=flat)
 ![Followers](https://img.shields.io/github/followers/myTselection?label=Followers&style=flat)
 [![GitHub profile](https://img.shields.io/badge/GitHub-myTselection-181717?logo=github&logoColor=white)](https://github.com/myTselection)
