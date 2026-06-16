@@ -49,7 +49,7 @@ Some Home Assistant related forks and experiments live under this account too. T
 - [HA-load-balancer](https://github.com/myTselection/HA-load-balancer)
 - [ha-car_wash](https://github.com/myTselection/ha-car_wash)
 - [hass-cardwallet](https://github.com/myTselection/hass-cardwallet) and [lovelace-cardwallet](https://github.com/myTselection/lovelace-cardwallet) 
-- [shopping-list-manager](https://github.com/myTselection/shopping-list-manager] and [shopping-list-manager-card](https://github.com/myTselection/shopping-list-manager-card)
+- [shopping-list-manager](https://github.com/myTselection/shopping-list-manager) and [shopping-list-manager-card](https://github.com/myTselection/shopping-list-manager-card)
 - [alfen_modbus](https://github.com/myTselection/alfen_modbus)
 - [clock-weather-card](https://github.com/myTselection/clock-weather-card)
 - [mobile_vikings](https://github.com/myTselection/mobile_vikings)
