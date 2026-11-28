@@ -1,5 +1,7 @@
 # myTselection
 
+Since GitHub messed up my account for months to be publicly accessible, I opened a new account: [https://github.com/myTselectionPublic](https://github.com/myTselectionPublic). All my publicly shared repo's were moved into that public account. Since end of November 2026, this original myTselection account got fixed by GitHub and is accessible again. 
+
 Home Assistant custom integrations, mostly focused on Belgian services, local utilities, subscriptions, mobility, energy, and practical day-to-day automation.
 
 Pronounced *mighty selection*. The name comes from *my Technology selection*.
